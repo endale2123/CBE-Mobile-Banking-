@@ -1,0 +1,35 @@
+# CBE Mobile Banking
+
+A full-stack mobile banking application with admin and user roles, built with **Flutter**, **Node.js**, and **MySQL**. The admin can manage users (Create, Read, Update, Delete), while users can log in with credentials and access their dashboard.
+
+## Features
+
+### Admin Side
+- Create new users
+- View user list
+- Update user information
+- Delete users
+- Reset user passwords to default
+
+### User Side
+- Log in with username and password
+- Secure authentication using JWT
+- View personal dashboard
+
+## Tech Stack
+
+- **Frontend:** Flutter (Web & Mobile)
+- **Backend:** Node.js + Express
+- **Database:** MySQL
+- **Authentication:** JWT (JSON Web Tokens)
+- **API:** RESTful
+
+## Installation
+
+### Backend (Node.js)
+1. Go to the `backend/` directory
+2. Install dependencies:
+   ```bash
+   npm install
+
+ default password(123456) 
